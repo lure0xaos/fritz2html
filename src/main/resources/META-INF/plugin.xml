@@ -1,0 +1,28 @@
+<idea-plugin resource-bundle="messages.Fritz2Bundle">
+    <id>com.github.lure0xaos.fritz2html</id>
+    <name>HTML to Fritz2 DSL Converter</name>
+    <vendor email="lure.of.chaos@gmail.com" url="https://githib.com/lure0xaos/fritz2html">Lure of Chaos</vendor>
+    <description><![CDATA[
+        A smart tool that automatically intercepts pasted HTML code inside Kotlin files 
+        and converts it into clean, authentic <b>Fritz2 DSL</b> markup.
+    ]]></description>
+    <change-notes><![CDATA[
+        <ul>
+            <li>Initial release.</li>
+            <li>Added support for modern K2 compiler mode.</li>
+            <li>Implemented smart clipboard HTML text detection.</li>
+        </ul>
+    ]]></change-notes>
+    <depends>com.intellij.modules.platform</depends>
+    <depends>org.jetbrains.kotlin</depends>
+    <extensions defaultExtensionNs="org.jetbrains.kotlin">
+        <supportsKotlinPluginMode supportsK2="true"/>
+        <supportsKotlinPluginMode name="k1"/>
+        <supportsKotlinPluginMode name="k2"/>
+    </extensions>
+    <extensions defaultExtensionNs="com.intellij">
+        <errorHandler implementation="com.intellij.diagnostic.JetBrainsMarketplaceErrorReportSubmitter"/>
+        <copyPastePostProcessor order="last"
+                                implementation="com.github.lure0xaos.fritz2html.HtmlToFritzPasteProcessor"/>
+    </extensions>
+</idea-plugin>
