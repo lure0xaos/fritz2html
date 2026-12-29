@@ -1,10 +1,10 @@
 plugins {
-    kotlin("jvm") version "2.4.0"
-    id("org.jetbrains.intellij.platform") version "2.18.0"
+    kotlin("jvm") version "2.4.21"
+    id("org.jetbrains.intellij.platform") version "2.20.1"
 }
 
 group = "com.github.lure0xaos"
-version = "1.0.0"
+version = "1.0.1"
 
 repositories {
     mavenCentral()
@@ -15,11 +15,11 @@ repositories {
 
 dependencies {
     intellijPlatform {
-        intellijIdeaUltimate("2026.1")
+        intellijIdeaUltimate("2026.3.2")
         bundledPlugins("org.jetbrains.kotlin")
-        plugins("io.data2viz.kotlinx.htmlplugin:1.1.2")
+//        plugins("io.data2viz.kotlinx.htmlplugin:1.1.2")
     }
-    implementation("org.jsoup:jsoup:1.22.2")
+    implementation("org.jsoup:jsoup:1.24.1")
     
     testImplementation(kotlin("test"))
 }
@@ -35,7 +35,7 @@ intellijPlatform {
         version = "1.0.0"
         ideaVersion {
             sinceBuild = "261"
-            untilBuild = "262.*"
+            untilBuild = "264.*"
         }
     }
     publishing {

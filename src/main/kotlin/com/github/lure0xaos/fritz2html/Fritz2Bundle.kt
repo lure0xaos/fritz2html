@@ -6,7 +6,7 @@ import java.util.function.Supplier
 
 private const val BUNDLE_PATH = "messages.Fritz2Bundle"
 
-object Fritz2Bundle : DynamicBundle(BUNDLE_PATH) {
+object Fritz2Bundle : DynamicBundle(Fritz2Bundle::class.java, BUNDLE_PATH) {
 
     @JvmStatic
     fun message(@PropertyKey(resourceBundle = BUNDLE_PATH) key: String, vararg params: Any): String =

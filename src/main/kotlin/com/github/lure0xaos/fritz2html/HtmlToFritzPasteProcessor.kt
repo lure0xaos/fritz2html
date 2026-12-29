@@ -129,9 +129,10 @@ class HtmlToFritzPasteProcessor : CopyPastePostProcessor<TextBlockTransferableDa
         private const val KT_EXT = ".kt"
         private const val IMPORT_PREFIX = "import "
 
-        val neededImports: Array<String> = arrayOf(
-            "import dev.fritz2.core.*",
-            "import kotlinx.coroutines.flow.*",
-        )
     }
 }
+
+val neededImports: Array<String> = arrayOf(
+    "import dev.fritz2.core.*",
+    "import kotlinx.coroutines.flow.*",
+)
